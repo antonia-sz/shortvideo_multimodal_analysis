@@ -1,5 +1,5 @@
 """
-脚本名称：frame_extract_all.py
+脚本名称：frame_extractor.py
 功能说明：视频批量切帧工具（全量版）
 
 主要功能：

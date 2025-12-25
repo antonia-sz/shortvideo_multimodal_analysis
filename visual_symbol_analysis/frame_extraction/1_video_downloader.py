@@ -1,5 +1,5 @@
 """
-脚本名称：download_from_excel.py
+脚本名称：douyin_video_downloader.py
 功能说明：抖音视频批量下载工具
 
 主要功能：

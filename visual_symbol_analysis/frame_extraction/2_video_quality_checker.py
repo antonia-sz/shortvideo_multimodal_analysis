@@ -1,5 +1,5 @@
 """
-脚本名称：check_videos_and_match_excel.py
+脚本名称：douyin_video_quality_checker.py
 功能说明：已下载视频质检工具
 
 主要功能：
